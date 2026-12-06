@@ -29,10 +29,10 @@ outPutLog.addEventListener("click", () => {
 
 const title = document.querySelector(".title")
 title.addEventListener("mouseenter", () => {
-console.log(title.textContent)
+  console.log(title.textContent)
 })
 
-const changeBackground=document.querySelector("#change-background")
+const changeBackground = document.querySelector("#change-background")
 changeBackground.addEventListener("click", () => {
   changeBackground.classList.toggle("active")
 })

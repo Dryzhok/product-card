@@ -26,3 +26,4 @@ function getProduct (budget) {
   }
 }
 
+getProduct (50000)
